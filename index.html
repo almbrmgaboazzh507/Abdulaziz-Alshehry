@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مقرر الحاسب الآلي - الصف الأول الثانوي</title>
+    <style>
+        /* التنسيق لجعله يبدو احترافياً */
+        body {
+            font-family: 'Tahoma', 'Arial', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 0;
+            background-color: #e9ecef;
+            color: #343a40;
+        }
+        .header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 5px solid #0056b3;
+            /* إضافة خاصية Flexbox لتنظيم الشعار والنصوص */
+            display: flex; 
+            justify-content: center; /* توسيط المحتوى الأفقي */
+            align-items: center; /* توسيط المحتوى العمودي */
+            position: relative; /* لتمكين وضع الشعار في الزاوية */
+        }
+        .header-content {
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .header h2 {
+            margin: 5px 0 0 0;
+            font-size: 1.5em;
+            color: #d1ecf1; /* لون أفتح للعناوين الفرعية */
+        }
+        /* تنسيق الشعار ليتم وضعه في الزاوية */
+        .logo {
+            position: absolute; /* وضع مطلق */
+            right: 20px; /* 20 بكسل من اليمين */
+            top: 50%; /* في منتصف الارتفاع */
+            transform: translateY(-50%); /* تعديل لجعله في المنتصف تماماً */
+            width: 90px; /* حجم مناسب للشعار */
+            height: auto;
+            background-color: white; /* خلفية بيضاء للشعار إذا لم يكن شفافاً */
+            padding: 5px;
+            border-radius: 5px;
+        }
+
+        /* باقي التنسيقات (مثل navbar و container) تبقى كما هي */
+        .navbar {
+            background-color: #343a40;
+            text-align: center;
+            padding: 10px 0;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            font-size: 16px;
+            display: inline-block;
+            transition: background-color 0.3s;
+        }
+        .navbar a:hover {
+            background-color: #0056b3;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px 40px;
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        /* ... باقي تنسيقات h2 و info-box ... */
+    </style>
+</head>
+<body>
+    <div class="header">
+        
+        <img src="images/moe-logo.png" alt="شعار وزارة التعليم" class="logo">
+        
+        <div class="header-content">
+            <h1>مقرر الحاسب وتقنية المعلومات</h1>
+            <h2>الصف الأول الثانوي - نظام المسارات</h2>
+        </div>
+    </div>
+    
+    <nav class="navbar">
+        <a href="#goals">الأهداف</a>
+        <a href="#units-list">وحدات المنهج</a>
+        <a href="https://schools.madrasati.sa/" target="_blank">منصة مدرستي</a>
+        <a href="#designer-info">عن المصمم</a>
+    </nav>
+
+    <div class="container">
+        <h2 id="goals">المنهج والأهداف</h2>
+        <p>يركز مقرر الحاسب الآلي للصف الأول الثانوي على تزويد الطالب بالأساسيات اللازمة لفهم العصر الرقمي، من مفاهيم البرمجة إلى التعامل مع البيانات وأمن المعلومات، وذلك لتمكينهم في مساراتهم المستقبلية.</p>
+
+        <h3 id="units-list">الوحدات الرئيسية للمنهج</h3>
+        <ul>
+            <li>مقدمة في علوم الحاسب والذكاء الاصطناعي.</li>
+            <li>أساسيات البرمجة باستخدام لغة (بايثون/سكريتش).</li>
+            <li>الشبكات والإنترنت وأمن المعلومات والتهديدات السيبرانية.</li>
+            <li>التعامل الاحترافي مع البيانات وتطبيقات الأوفيس المتقدمة.</li>
+        </ul>
+
+        <h2 id="designer-info">تصميم وتنفيذ الطالب</h2>
+        <div class="info-box">
+            <p><strong>الطالب المصمم:</strong> عبد العزيز ظافر سليمان الشهري</p>
+            <p><strong>المرحلة التعليمية:</strong> الصف الأول الثانوي</p>
+        </div>
+
+        <h2>إشراف وتوجيه المعلم</h2>
+        <div class="info-box">
+            <p><strong>معلم المادة:</strong> الأستاذ عبد الله الغامدي</p>
+        </div>
+
+        <h4>رسالة حول المشروع</h4>
+        <blockquote>
+            تم تصميم هذا الموقع الإلكتروني كجزء من متطلبات المقرر العملي لمادة الحاسب الآلي، بهدف تطبيق مهارات HTML و CSS. وهو يمثل إنجازاً في رحلة تعلم أساسيات تطوير الويب والبرمجة.
+        </blockquote>
+
+    </div>
+
+    <div class="footer">
+        <p>جميع الحقوق محفوظة للمشروع التعليمي &copy; 2025</p>
+    </div>
+</body>
+</html>
